@@ -21,18 +21,18 @@ export const ITINERARY_DAYS: ItineraryDay[] = [
     title: "GAME ON",
     subtitle: "Tijani's 40th Birthday",
     description:
-      "We're kicking things off with a proper sports day. Teams, games, competition, plenty of laughs and serious bragging rights on the line. The morning belongs to the playing field; the evening belongs to Tijani. Reset, get dressed, and celebrate Tijani.",
+      "We’re kicking things off with a games day. Teams, games, competition and plenty of laughs. The morning belongs to your inner child; the evening belongs to Tijani. Reset, get dressed, and celebrate Tijani. ",
     activities: [
       {
         label: "Morning",
-        detail: "Sports day with teams, games and competition",
+        detail: "Games day",
       },
       {
         label: "Evening",
         detail: "Tijani's 40th birthday celebration",
         dressCode: {
           title: "DRESS CODE — TJ'S BIRTHDAY",
-          body: "Dress to celebrate Tijani's 40th in style. View the guide below for outfit inspiration for the evening.", 
+          body: "Dress to celebrate Tijani's 40th in style. View the guide below for outfit inspiration for the evening.",
           cta: "View our dress code guide for inspiration",
           href: "/dress-code/dress-code-TJ-dec-17.pdf",
         },
