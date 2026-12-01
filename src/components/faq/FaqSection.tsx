@@ -87,6 +87,30 @@ const FAQS = [
     answer:
       "December in Phuket is warm and coastal. Pack light, breathable fabrics and dress for heat and humidity. Thailand uses Type A/C/O sockets at 220V/50Hz. Bring an adapter if needed.",
   },
+  {
+    question: "Can I arrange a nanny or babysitter during the trip?",
+    answer: (
+      <>
+        Yes. For those travelling with children, there&apos;s a nanny and
+        babysitting service available called <strong>The Family Service</strong>
+        , which was recommended to us by our event planners. They offer hourly,
+        full-day and package services (including live-out and live-in options),
+        and rates vary by the number of children. If you&apos;re interested,
+        please visit their website and reach out to them directly to make a
+        booking.
+        <br />
+        <br />
+        <a
+          href="https://www.thefamilyservice.com"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="underline font-medium transition-colors hover:text-[#2C5F2D]"
+        >
+          Visit The Family Service website →
+        </a>
+      </>
+    ),
+  },
 ];
 
 export function FaqSection() {
